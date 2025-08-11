@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시우의 코딩 일기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>시우의 코딩 일기</h1>
+            <div class="header-controls">
+                <div class="font-size-controls">
+                    <button id="fontSizeDecrease" class="font-size-btn" title="글자 크기 줄이기">A-</button>
+                    <span id="fontSizeDisplay" class="font-size-display">100%</span>
+                    <button id="fontSizeIncrease" class="font-size-btn" title="글자 크기 키우기">A+</button>
+                </div>
+                <button id="darkModeToggle" class="dark-mode-toggle" title="다크모드 전환">
+                    <span class="toggle-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">홈</a></li>
+                <li><a href="#">일기쓰기</a></li>
+                <li><a href="#">목록</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="diary-form">
+            <h2>일기 작성하기</h2>
+            <form id="diaryForm">
+                <div class="form-group">
+                    <label for="title">제목</label>
+                    <input type="text" id="title" name="title" placeholder="오늘의 제목을 입력하세요" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">날짜</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="content">내용</label>
+                    <textarea id="content" name="content" rows="10" placeholder="오늘 있었던 일이나 느낀 점을 자유롭게 작성하세요..." required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mood">오늘의 기분</label>
+                    <select id="mood" name="mood" required>
+                        <option value="">기분을 선택하세요</option>
+                        <option value="happy">😊 행복</option>
+                        <option value="good">😌 좋음</option>
+                        <option value="normal">😐 보통</option>
+                        <option value="bad">😔 나쁨</option>
+                        <option value="terrible">😢 최악</option>
+                    </select>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">저장하기</button>
+                    <button type="reset" class="btn-secondary">다시쓰기</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="diary-list">
+            <h2>저장된 일기 목록</h2>
+            <div id="diaryList" class="diary-items">
+                <!-- 일기 목록이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 민호의 코딩 일기. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
